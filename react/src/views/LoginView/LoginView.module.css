@@ -1,0 +1,176 @@
+.form-button {
+    margin-left: 165px;
+    margin-right: 100px;
+}
+
+.buttonRow {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding-top: 1rem;
+}
+
+.registerLink {
+    margin-left: 2rem;
+    font-family: 'Permanent Marker', cursive;
+    font-size: 1rem;
+    color: var(--green-medium);
+    text-decoration: none;
+
+}
+
+.registerLink:hover {
+    text-decoration: underline;
+
+}
+
+
+.loginContent {
+    position: relative;
+    max-width: 500px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+.title {
+    color: rgb(31, 197, 106);
+    font-size: 7rem;
+    margin-top: -23px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    line-height: 1;
+}
+
+.fieldRow {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.2rem;
+}
+
+.fieldRow label {
+    width: 120px;
+    /*notebook alignment*/
+    margin-right: 5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.5rem;
+    font-weight: normal;
+}
+
+.fieldRow input {
+    width: 260px;
+    font-size: 1rem;
+    padding: 0.4rem 0.6rem;
+}
+
+.usernameRow {
+    margin-top: 0;
+    /*vertical placement*/
+    text-align: left;
+}
+
+.passwordRow {
+    margin-top: 0.5rem;
+    margin-right: 50px;
+}
+
+.passwordRow input {
+    margin-left: 1px;
+}
+
+.usernameRow label {
+    width: 120px;
+}
+
+.formArea {
+    margin-top: 60px;
+    border-radius: 12px;
+    min-height: 100%;
+    padding: 1rem;
+    z-index: 0;
+    max-width: 800px;
+}
+
+
+.formArea label {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    color: rgb(60, 60, 60);
+}
+
+.formArea input {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    padding: 0rem, 0.6rem;
+}
+
+.formButton {
+    width: auto;
+    background: linear-gradient(135deg, rgb(31, 197, 106), var(--blue-medium));
+    color: white;
+    padding: 0.8rem 2rem;
+    margin-right: 20px;
+    margin-left: 30px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2 ease, background-color 0.2 ease;
+}
+
+.formButton:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, var(--blue-medium), rgb(31, 197, 106));
+}
+
+.buttonRow {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.registerLink {
+    font-size: 0.95rem;
+
+}
+
+
+
+
+/* background effect */
+/*.heroBackground {
+    background-color: var(--white);
+    padding: 0rem  1.5rem;
+    position: fixed;
+    top: 0;
+
+    width: 100vw;
+    min-height: 100vh;
+    z-index: 1;
+
+    background-color: var(--white);
+
+    background-image: linear-gradient(var(--white) 130px, transparent 0), /* top white space */
+
+/*   repeating-linear-gradient(to bottom,
+            var(--white) 0px,
+            var(--white) 24px,
+            var(--blue-medium) 24px,
+            var(--blue-medium) 26px);
+    background-repeat: no-repeat, repeat-y;
+    background-size: 100% auto, 100%auto;
+}*/
+
+/*.heroBackground::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 60px;
+    width: 2px;
+    height: 100%;
+    background-color: rgba(255, 0, 0, 0.3);
+
+}*/

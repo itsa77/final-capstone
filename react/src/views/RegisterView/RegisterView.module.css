@@ -1,0 +1,49 @@
+.form-button {
+    margin-left: 165px;
+    margin-right: 15px;
+}
+
+.ruleValid {
+    color: green;
+}
+
+.ruleInvalid {
+    color: red;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: 600;
+    color: rgb(31, 197, 106);
+    margin-top: 6px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    text-align: center;
+    line-height: 1;
+}
+
+.button {
+    background: linear-gradient(135deg, var(--blue-medium), rgb(31, 197, 106));
+    color: var(--white);
+    padding: 0.7rem 1.8rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    border: none;
+    transition: transform 0.2s ease;
+    margin: 10px;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, rgb(31, 197, 106), var(--blue-medium));
+}
+
+label {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+li {
+    text-align: left;
+    margin-left: 28%;
+}

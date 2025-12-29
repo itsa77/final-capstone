@@ -1,0 +1,102 @@
+/*makes it easy for reuse*/
+
+:root {
+    --blue-light: #e8f3ff;
+    --blue-medium: #4a90e2;
+    --green-medium: #3cbf8a;
+    --green-light-medium: #4bd378; 
+    --text-dark: #1a1a1a;
+    --text-light: #555;
+    --white: #ffffff;
+}
+
+
+/*the main title*/
+.title {
+    font-size: 8rem;
+    font-weight: 600;
+    color: rgb(31, 197, 106);
+    margin: -47px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    text-align: center;
+    line-height: 1;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    margin-bottom: 3rem;
+    margin-top: 2rem;
+}
+
+
+
+.button {
+    background: linear-gradient(135deg, var(--blue-medium), rgb(31, 197, 106));
+    color: var(--white);
+    padding: 0.7rem 1.8rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    border: none;
+    transition: transform 0.2s ease;
+    margin: 10px;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, rgb(31, 197, 106), var(--blue-medium));
+}
+
+.container {
+  position: relative; 
+  z-index: 1;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  padding-top: 0.5rem;
+}
+
+
+/*.heroPanel {
+    position: absolute;
+    top: 0;
+    left: 140px; /* how close to red line? 
+    width: 680px;
+    min-height: 100%;
+    background-color: rgba(210, 210, 210, 0.88); /*determines color how opaque
+    border-radius: 12px;
+    padding: 2rem 2rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    z-index: 0;
+}*/
+
+/* background effect */
+/*.heroBackground {
+    background-color: var(--white);
+    padding: 0rem  1.5rem;
+    position: relative;
+    min-height: 100vh;
+
+    background-image: linear-gradient(var(--white) 130px, transparent 0), /* top white space */
+        
+       /* repeating-linear-gradient(to bottom,
+            var(--white) 0px,
+            var(--white) 24px,
+            var(--blue-medium) 24px,
+            var(--blue-medium) 26px);
+    background-repeat: no-repeat, repeat-y;
+    background-size: 100% auto, 100%auto;
+}
+
+.heroBackground::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 60px;
+    width: 2px;
+    height: 100%;
+    background-color: rgba(255, 0, 0, 0.3);
+
+}
+*/
